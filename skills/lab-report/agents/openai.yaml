@@ -1,0 +1,7 @@
+interface:
+  display_name: "Lab Report"
+  short_description: "按高校模板生成轻量实验报告"
+  default_prompt: "Use $lab-report to complete a Chinese lab report from my Word template and experiment guide."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,329 @@
+{
+  "74LS00": {
+    "name_cn": "四2输入与非门",
+    "type": "logic_gate",
+    "logic_name": "与非门",
+    "expression": "Y=\\overline{A\\cdot B}",
+    "inputs": ["A", "B"],
+    "outputs": ["Y"],
+    "truth_table_logic": "nand",
+    "mnemonic": "全1出0，有0出1",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS02": {
+    "name_cn": "四2输入或非门",
+    "type": "logic_gate",
+    "logic_name": "或非门",
+    "expression": "Y=\\overline{A+B}",
+    "inputs": ["A", "B"],
+    "outputs": ["Y"],
+    "truth_table_logic": "nor",
+    "mnemonic": "全0出1，有1出0",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS04": {
+    "name_cn": "六反相器",
+    "type": "logic_gate",
+    "logic_name": "非门",
+    "expression": "Y=\\overline{A}",
+    "inputs": ["A"],
+    "outputs": ["Y"],
+    "truth_table_logic": "not",
+    "mnemonic": "输入取反",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS08": {
+    "name_cn": "四2输入与门",
+    "type": "logic_gate",
+    "logic_name": "与门",
+    "expression": "Y=A\\cdot B",
+    "inputs": ["A", "B"],
+    "outputs": ["Y"],
+    "truth_table_logic": "and",
+    "mnemonic": "全1出1，有0出0",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS10": {
+    "name_cn": "三3输入与非门",
+    "type": "logic_gate",
+    "logic_name": "与非门",
+    "expression": "Y=\\overline{A\\cdot B\\cdot C}",
+    "inputs": ["A", "B", "C"],
+    "outputs": ["Y"],
+    "truth_table_logic": "nand",
+    "mnemonic": "全1出0，有0出1",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS20": {
+    "name_cn": "双4输入与非门",
+    "type": "logic_gate",
+    "logic_name": "与非门",
+    "expression": "Y=\\overline{A\\cdot B\\cdot C\\cdot D}",
+    "inputs": ["A", "B", "C", "D"],
+    "outputs": ["Y"],
+    "truth_table_logic": "nand",
+    "mnemonic": "全1出0，有0出1",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS32": {
+    "name_cn": "四2输入或门",
+    "type": "logic_gate",
+    "logic_name": "或门",
+    "expression": "Y=A+B",
+    "inputs": ["A", "B"],
+    "outputs": ["Y"],
+    "truth_table_logic": "or",
+    "mnemonic": "有1出1，全0出0",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS86": {
+    "name_cn": "四2输入异或门",
+    "type": "logic_gate",
+    "logic_name": "异或门",
+    "expression": "Y=A\\oplus B",
+    "inputs": ["A", "B"],
+    "outputs": ["Y"],
+    "truth_table_logic": "xor",
+    "mnemonic": "相异出1，相同出0",
+    "pins": {
+      "input": [],
+      "output": [],
+      "power": {}
+    },
+    "typical_faults": [
+      "输入端悬空可能导致输出状态不稳定",
+      "Vcc或GND连接错误会导致芯片无正常输出"
+    ]
+  },
+  "74LS192": {
+    "name_cn": "十进制同步可逆计数器",
+    "name_en": "UP/DOWN BCD Decade (8421) Counter",
+    "aliases": ["SN54/74LS192", "SN54LS192", "SN74LS192"],
+    "datasheet": "references/datasheets/SN54-74LS192.PDF",
+    "type": "counter",
+    "features": [
+      "Low Power ... 95 mW Typical Dissipation",
+      "High Speed ... 40 MHz Typical Count Frequency",
+      "Synchronous Counting",
+      "Asynchronous Master Reset and Parallel Load",
+      "Individual Preset Inputs",
+      "Cascading Circuitry Internally Provided",
+      "Input Clamp Diodes Limit High Speed Termination Effects"
+    ],
+    "pins": {
+      "input": ["CPU", "CPD", "MR", "PL", "P0", "P1", "P2", "P3"],
+      "output": ["Q0", "Q1", "Q2", "Q3", "TCD", "TCU"],
+      "power": {
+        "VCC": 16,
+        "GND": 8
+      },
+      "pinout": {
+        "1": "P1",
+        "2": "Q1",
+        "3": "Q0",
+        "4": "CPD",
+        "5": "CPU",
+        "6": "Q2",
+        "7": "Q3",
+        "8": "GND",
+        "9": "P3",
+        "10": "P2",
+        "11": "PL",
+        "12": "TCU",
+        "13": "TCD",
+        "14": "MR",
+        "15": "P0",
+        "16": "VCC"
+      }
+    },
+    "mode_select_table": [
+      {"MR": "H", "PL": "X", "CPU": "X", "CPD": "X", "mode": "Reset (Asyn.)"},
+      {"MR": "L", "PL": "L", "CPU": "X", "CPD": "X", "mode": "Preset (Asyn.)"},
+      {"MR": "L", "PL": "H", "CPU": "H", "CPD": "H", "mode": "No Change"},
+      {"MR": "L", "PL": "H", "CPU": "LOW-to-HIGH transition", "CPD": "H", "mode": "Count Up"},
+      {"MR": "L", "PL": "H", "CPU": "H", "CPD": "LOW-to-HIGH transition", "mode": "Count Down"}
+    ],
+    "truth_table_logic": "mode_select_table",
+    "typical_faults": [
+      "CPD未接收到有效脉冲 → 不计数",
+      "CPU未保持高电平 → 减计数异常",
+      "PL或MR误处于有效状态 → 异常清零/置数"
+    ]
+  },
+  "CD4511B": {
+    "name_cn": "CMOS BCD至7段锁存解码驱动器",
+    "name_en": "CMOS BCD-to-7-Segment Latch Decoder Drivers",
+    "datasheet": "references/datasheets/CD4511B.PDF",
+    "type": "decoder",
+    "logic_name": "BCD-to-7-segment latch decoder driver",
+    "inputs": ["A", "B", "C", "D", "LE/STROBE", "BI", "LT"],
+    "outputs": ["a", "b", "c", "d", "e", "f", "g"],
+    "active_low_inputs": ["BI", "LT"],
+    "features": [
+      "High-output-sourcing capability up to 25 mA",
+      "Input latches for BCD Code storage",
+      "Lamp Test and Blanking capability",
+      "7-segment outputs blanked for BCD input codes > 1001",
+      "100% tested for quiescent current at 20 V",
+      "5-V, 10-V, and 15-V parametric ratings"
+    ],
+    "applications": [
+      "Driving common-cathode LED displays",
+      "Multiplexing with common-cathode LED displays",
+      "Driving incandescent displays",
+      "Driving low-voltage fluorescent displays"
+    ],
+    "pins": {
+      "input": ["A", "B", "C", "D", "LE/STROBE", "BI", "LT"],
+      "output": ["a", "b", "c", "d", "e", "f", "g"],
+      "power": {
+        "VDD": 16,
+        "VSS": 8
+      },
+      "pinout": {
+        "1": "B",
+        "2": "C",
+        "3": "LT",
+        "4": "BI",
+        "5": "LE/STROBE",
+        "6": "D",
+        "7": "A",
+        "8": "VSS",
+        "9": "e",
+        "10": "d",
+        "11": "c",
+        "12": "b",
+        "13": "a",
+        "14": "g",
+        "15": "f",
+        "16": "VDD"
+      }
+    },
+    "truth_table_logic": "bcd_to_7_segment_latch_decoder_driver",
+    "truth_table": [
+      {"LE": "X", "BI": "X", "LT": "0", "D": "X", "C": "X", "B": "X", "A": "X", "a": "1", "b": "1", "c": "1", "d": "1", "e": "1", "f": "1", "g": "1", "display": "8"},
+      {"LE": "X", "BI": "0", "LT": "1", "D": "X", "C": "X", "B": "X", "A": "X", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "0", "B": "0", "A": "0", "a": "1", "b": "1", "c": "1", "d": "1", "e": "1", "f": "1", "g": "0", "display": "0"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "0", "B": "0", "A": "1", "a": "0", "b": "1", "c": "1", "d": "0", "e": "0", "f": "0", "g": "0", "display": "1"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "0", "B": "1", "A": "0", "a": "1", "b": "1", "c": "0", "d": "1", "e": "1", "f": "0", "g": "1", "display": "2"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "0", "B": "1", "A": "1", "a": "1", "b": "1", "c": "1", "d": "1", "e": "0", "f": "0", "g": "1", "display": "3"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "1", "B": "0", "A": "0", "a": "0", "b": "1", "c": "1", "d": "0", "e": "0", "f": "1", "g": "1", "display": "4"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "1", "B": "0", "A": "1", "a": "1", "b": "0", "c": "1", "d": "1", "e": "0", "f": "1", "g": "1", "display": "5"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "1", "B": "1", "A": "0", "a": "0", "b": "0", "c": "1", "d": "1", "e": "1", "f": "1", "g": "1", "display": "6"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "0", "C": "1", "B": "1", "A": "1", "a": "1", "b": "1", "c": "1", "d": "0", "e": "0", "f": "0", "g": "0", "display": "7"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "0", "B": "0", "A": "0", "a": "1", "b": "1", "c": "1", "d": "1", "e": "1", "f": "1", "g": "1", "display": "8"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "0", "B": "0", "A": "1", "a": "1", "b": "1", "c": "1", "d": "0", "e": "0", "f": "1", "g": "1", "display": "9"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "0", "B": "1", "A": "0", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "0", "B": "1", "A": "1", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "1", "B": "0", "A": "0", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "1", "B": "0", "A": "1", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "1", "B": "1", "A": "0", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "0", "BI": "1", "LT": "1", "D": "1", "C": "1", "B": "1", "A": "1", "a": "0", "b": "0", "c": "0", "d": "0", "e": "0", "f": "0", "g": "0", "display": "Blank"},
+      {"LE": "1", "BI": "1", "LT": "1", "D": "X", "C": "X", "B": "X", "A": "X", "a": "*", "b": "*", "c": "*", "d": "*", "e": "*", "f": "*", "g": "*", "display": "*", "note": "Depends on BCD code previously applied when LE = 0"}
+    ],
+    "typical_faults": []
+  },
+  "NE555": {
+    "name_cn": "555定时器",
+    "name_en": "Timer NE/SA/SE555/SE555C",
+    "aliases": ["NE/SA/SE555/SE555C", "NE555D", "NE555N"],
+    "datasheet": "references/datasheets/NE555.PDF",
+    "type": "timer",
+    "logic_name": "monolithic timing circuit",
+    "inputs": ["TRIGGER", "RESET", "CONTROL VOLTAGE", "THRESHOLD"],
+    "outputs": ["OUTPUT", "DISCHARGE"],
+    "features": [
+      "Turn-off time less than 2 us",
+      "Max. operating frequency greater than 500kHz",
+      "Timing from microseconds to hours",
+      "Operates in both astable and monostable modes",
+      "High output current",
+      "Adjustable duty cycle",
+      "TTL compatible",
+      "Temperature stability of 0.005% per °C"
+    ],
+    "applications": [
+      "Precision timing",
+      "Pulse generation",
+      "Sequential timing",
+      "Time delay generation",
+      "Pulse width modulation"
+    ],
+    "pins": {
+      "input": ["TRIGGER", "RESET", "CONTROL VOLTAGE", "THRESHOLD"],
+      "output": ["OUTPUT", "DISCHARGE"],
+      "power": {
+        "VCC": 8,
+        "GND": 1
+      },
+      "pinout": {
+        "1": "GND",
+        "2": "TRIGGER",
+        "3": "OUTPUT",
+        "4": "RESET",
+        "5": "CONTROL VOLTAGE",
+        "6": "THRESHOLD",
+        "7": "DISCHARGE",
+        "8": "VCC"
+      }
+    },
+    "modes": ["astable", "monostable"],
+    "typical_faults": []
+  }
+}
